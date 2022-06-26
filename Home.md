@@ -3,4 +3,4 @@
 
 Monster API
 
-Levels parameters
+Level parameters
